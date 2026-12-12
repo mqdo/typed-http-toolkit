@@ -1,5 +1,7 @@
 # typed-http-toolkit
 
+![CI](https://github.com/mqdo/typed-http-toolkit/actions/workflows/ci.yml/badge.svg)
+
 Typed webhook payload guard and fetchWithRetry for flaky SaaS APIs, with tests.
 
 ## Why
