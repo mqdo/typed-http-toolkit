@@ -51,7 +51,7 @@ Inside, "fetchWithRetry()" has a loop for fetching. By default, it tries to fetc
 ## Limitations and next steps
 
 - No wait between attempts yet: will be helpful during an outage of the server.
-- A 200 answer with a non-JSON body still can be passed as await res.json() is put outside of a try...catch bracket.
+- A 200 answer with a non-JSON body still throws an error as await res.json() is put outside of a try...catch bracket.
 - Use it only for requests that are safe to repeat, because it could adjust data twice or worse, charge customer twice.
 
 ## License
